@@ -14,7 +14,7 @@ jobs:
     permissions:
       contents: write
 
-    uses: rwunderer/renovate/.github/workflows/reusable-auto-tag.yml@226963facf555ddb31fb11081ce2787711b76078 # main
+    uses: rwunderer/renovate/.github/workflows/reusable-auto-tag.yml@0bf0f7c252a860ca1520876d5baf9800cfb45e44 # main
     with:
       regex-pattern: "PACKER_VERSION=(\\d+\\.\\d+\\.\\d+)"
       tag-prefix: "v"
